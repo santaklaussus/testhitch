@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "aru-456911",
+  "private_key_id": "62c24bc914dc3675aef398a61c6afca0554cb6ac",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC/0nz+LFLNw1P3\nlIvFRanjkgXEF1oC01mDTs5GB9/gKLS60BKfXpupqnd1pw6kkjqpGWaf9BHpCKrx\n/Uo/bsCd+ES8aSYudc0514Ock0eZ9GE91sGorrxTmLaqE8en5I/1lh2JywIE3Oku\n7eB2NwLYpHW8sbvk77pmtOjvIpdxzYoAIORHshZAMYfIegPOGqkRVtRfUb1ymalv\nxaWX0229bICMK+AeCJE0LbligzSZRgygO0rUnbdufvGpPvuXXihbV3MbWEKkkaIU\n1hSmYOXg7+FGtB7lrUzNiSk6Ioqjca8FbbE8EwZgbqRhcryWWnZ3gmQioURyV6/e\nMjgCHORTAgMBAAECggEABjOHiSILftpvNv3m5naoYnjtVcsMqzKEKzVB5uXieQxn\n11hA5qt4BdKpSc6GSY/up8Cjkc07dpiqPU603UfqOZ31y7XshZKXLJg8IxsBznpy\nwFbwHzdshplVYm2arHtWChiTYnzp8LIbM1vkwBc3ZAot29VOuTzkyxg5i/pgaGd9\nCopbZeJgXcEjrVIfWE/KHpySmwkyAS6VkIcFVv3onIPBVuFN9ZrxRnIKYkvguywb\nTd/0ClznN+++Q1ZZqJMPkg75z4P9tDLUQd5otNmEkdJr+S7u++s6xysmQoP0RX4h\nrt0A8TkRg45EG5yAMajNk78SdeGZgKjrWqeE3+VipQKBgQDiP3Mykt9iLVfLlPeD\nMmDLHCsGTF4HRvYoNC+esQoVTWMHCKs4Ac5P8f2G9Fe3D70uJUPL0ktCcqoJuVQA\nclLsA4shqMcYF0fpcIElgnZZ4exiRhCI03193Nge37mpK9biaL4olu1BCzF3eC+m\nuMiSD+I9YahxCNnaDm3HPDXHFQKBgQDZDBy0//5mrdZDeVAJTD2db1qpCflsAivt\nUA5jdHC6rkST3Led72+jswEVEIIMfu7ytZYCdO9eFPTjss0Tj6xIcpq71pz07ekp\nA1HCY+qRlfEkjKeT12n5yUxNUhtoKVfvfvag9vi1lgeg5cHJLiam+C3h+9IHl0JD\n0TuM0MtXxwKBgQDOnlmLBzzAQV6bimjcRQbGluvn7Zg1lyW4o6gVieMGf0z/oHgV\nRvjuY7ZAKCdvBA2l9dxLaLrYbTVCeiDv43g9GCNY0vU32BMRanBXHCUPgtbJDOmO\nu24wop4w2+qHR4UP8c4v7V2w+BLt4zHJVZm+Yokfu28EA6xIisLQn/kQ3QKBgDJF\nLuTxIbAQdT7dex8cLG0pXFsodz9/5UKqtxpr3qwuLq38gf6vdTD6BbcmQqi4QYmv\naxYYlVQ6EFookH0GWsXQ3WvCEkpcTBN2tFoMoEil7NslRK7mRqJW8Dg8WyKt6LMM\nufygFwyfuhaXAGIjMUqc0quzknq1muBwNpWvylkDAoGBAL/TBMkF92JKqRA/mSTZ\n8Cg+Px5aQARJ9Q27EWqS2YBynYHZLu800uOMAnhOiVjD+oYZjEVZnbJ89CghJ1ke\no/QoBCh0oNw6dTkMIVd0aUZnJA4uQtjdPpKpv4XFedXA6svQ8AIXMF1ZyH/hPQU0\nuowKxEaygJv+cc6etUa/dY36\n-----END PRIVATE KEY-----\n",
+  "client_email": "chathitch@aru-456911.iam.gserviceaccount.com",
+  "client_id": "108659815239934570017",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/chathitch%40aru-456911.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "phone_number": "+77789009652",
+    "password": "12345"
+  },
+  {
+    "phone_number": "+77789009654",
+    "password": "123"
+  },
+  {
+    "phone_number": "321",
+    "password": "321"
+  },
+  {
+    "phone_number": "00000",
+    "password": "22222"
+  },
+  {
+    "phone_number": "999",
+    "password": "999"
+  },
+  {
+    "phone_number": "87081102995",
+    "password": "311091",
+    "role": "admin"
+  },
+  {
+    "phone_number": "+7789009652",
+    "password": "12345"
+  },
+  {
+    "phone_number": "87785006969",
+    "password": "311091"
+  }
+]

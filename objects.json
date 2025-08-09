@@ -1,0 +1,46 @@
+[
+  {
+    "phone_number": "+77789009652",
+    "name": "Милана",
+    "purpose": "Встречаться",
+    "photos": [
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_17.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_18.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_28.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_29.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_30.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_31.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_32.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_33.jpg",
+      "https://api.telegram.org/file/bot8226107385:AAHVZyViCKxp-bwrGEqMDMuyNiJwVzOsdbQ/photos/file_34.jpg"
+    ],
+    "bio": "afsdfsdafsdfsdafsdfsdafsdfsdafsdfsdafsdfsdafsdfsdafsdfsdafsdfsdafsdfsdafsdfsd",
+    "psycho_photo": "Санат"
+  },
+  {
+    "phone_number": "87785006969",
+    "name": "Madina",
+    "purpose": "секс",
+    "chronology": [
+      {
+        "date": "01/05/2025",
+        "description": "познаколмились в тиндере, дала свой профиль в инстаграм. попросил о встрече она сказала посмотри"
+      },
+      {
+        "date": "14/05/2025",
+        "description": "написал привет и не ответа уже месяц"
+      }
+    ],
+    "new_chronology": "Фильтрация по фазам: «игнор», «интерес»\n\nХронологическая лента:\n\n1. \n   Дата события: 01/05/2025  \n   Описание события: Познакомились в Тиндере, она дала свой профиль в Инстаграм. Я попросил о встрече, она сказала \"посмотри\".  \n   Эмоциональное состояние: Заинтересованность  \n   Смена тактики: Переход от онлайн общения к реальной встрече  \n   Действия и реакции: Мы проявили интерес друг к другу, она открылась и дала свой профиль, но на предложение о встрече ответила неопределенно.\n\n2. \n   Дата события: 14/05/2025  \n   Описание события: Написал \"привет\", но не получил ответа уже месяц.  \n   Эмоциональное состояние: Разочарование  \n   Смена тактики: Переход к ожиданию   \n   Действия и реакции: Я проявил инициативу, но она не ответила, что говорит о ее игнорировании и отсутствии интереса."
+  },
+  {
+    "phone_number": "87785006969",
+    "name": "Гуня",
+    "purpose": "Отношения"
+  },
+  {
+    "phone_number": "87081102995",
+    "name": "Айнура",
+    "purpose": "Секс"
+  }
+]
